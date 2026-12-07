@@ -6,5 +6,16 @@
         <link>https://flotools.org/appcast.xml</link>
         <description>Flo Tools updates</description>
         <language>en</language>
+        <item>
+            <title>Flo Tools 2027.1.0-beta.1</title>
+            <pubDate>Mon, 07 Dec 2026 18:30:00 -0500</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>2027.1.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <link>https://flotools.org/Flo-Tools-2027.1-beta.1/</link>
+            <description><![CDATA[<p>We're excited to announce that Flo Tools 2027.1 brings Flo Tools to a native Mac app! This means that Keyboard Maestro is no longer required. This beta requires macOS 13 Ventura or later. Please refer to the readme for more information.</p>]]></description>
+            <enclosure url="https://github.com/flotools/flotools/releases/download/v2027.1.0-beta.1/Flo.Tools.v2027.1.0-beta.1.zip" sparkle:edSignature="nVGS2MczfQV2tEET8p2ULnfIO8OaLrOtU0uM3e/Y56Rn7gQUZVWuuaXs9Zu8VC196cA2H0K5XxoEwtVCGFldCg==" length="2906868" type="application/octet-stream"/>
+        </item>
     </channel>
 </rss>
